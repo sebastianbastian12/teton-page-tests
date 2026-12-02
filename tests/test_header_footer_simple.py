@@ -8,7 +8,7 @@ from playwright.sync_api import Page
 BASE = "http://localhost:5500/web/index.html"
 
 # -------------------------
-# Helper functions
+# Helper  functions
 # -------------------------
 
 def formatted_today_string():
